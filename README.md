@@ -8,6 +8,9 @@ Fast aerial dogfights over the Arctic with four weapons, power-ups and special-m
 
 **Play it:** https://arctic-wing-patrol.vercel.app
 
+
+![arctic-wing-patrol Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Four weapons** — heavy machine cannons with close-range homing,
